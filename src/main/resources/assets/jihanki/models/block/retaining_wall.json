@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_column",
   "textures": {
-    "end": "jihanki:block/dirty_concrete_top",
+    "end": "jihanki:block/port_concrete",
     "side": "jihanki:block/retaining_wall"
   }
 }

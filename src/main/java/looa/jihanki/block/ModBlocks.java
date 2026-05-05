@@ -5,6 +5,7 @@ import looa.jihanki.block.entity.VendingMachine;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
+import net.minecraft.block.StairsBlock;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -24,11 +25,29 @@ public class ModBlocks {
         return Registry.register(Registries.BLOCK, blockID, block);
     }
 
+    public static final Block PORT_CONCRETE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "port_concrete", true
+    );
+    public static final Block EXPOSED_PORT_CONCRETE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "exposed_port_concrete", true
+    );
+    public static final Block PORT_CONCRETE_STAIRS = register(
+            new StairsBlock(PORT_CONCRETE.getDefaultState(), AbstractBlock.Settings.copy(PORT_CONCRETE)), "port_concrete_stairs", true
+    );
     public static final Block DIRTY_CONCRETE = register(
             new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "dirty_concrete", true
     );
+    public static final Block EXPOSED_DIRTY_CONCRETE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "exposed_dirty_concrete", true
+    );
+    public static final Block DIRTY_CONCRETE_STAIRS = register(
+            new StairsBlock(DIRTY_CONCRETE.getDefaultState(), AbstractBlock.Settings.copy(DIRTY_CONCRETE)), "dirty_concrete_stairs", true
+    );
     public static final Block OLD_CONCRETE = register(
             new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "old_concrete", true
+    );
+    public static final Block OLD_CONCRETE_STAIRS = register(
+            new StairsBlock(OLD_CONCRETE.getDefaultState(), AbstractBlock.Settings.copy(OLD_CONCRETE)), "old_concrete_stairs", true
     );
     public static final Block RETAINING_WALL = register(
             new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "retaining_wall", true
@@ -37,14 +56,23 @@ public class ModBlocks {
             new VendingMachine(AbstractBlock.Settings.create().nonOpaque().sounds(BlockSoundGroup.STONE)), "vending_machine", true
     );
     public static final Block VENDING_MACHINE_WHITE = register(
-            new Block(AbstractBlock.Settings.create().nonOpaque().sounds(BlockSoundGroup.STONE)), "vending_machine_white", true
+            new VendingMachine(AbstractBlock.Settings.create().nonOpaque().sounds(BlockSoundGroup.STONE)), "vending_machine_white", true
     );
 
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(JIHANKI_ITEM_GROUP_KEY).register(itemGroup -> {
             // Add to item group.
+            itemGroup.add(ModBlocks.PORT_CONCRETE.asItem());
+            itemGroup.add(ModBlocks.EXPOSED_PORT_CONCRETE.asItem());
+            itemGroup.add(ModBlocks.PORT_CONCRETE_STAIRS.asItem());
+
             itemGroup.add(ModBlocks.DIRTY_CONCRETE.asItem());
+            itemGroup.add(ModBlocks.EXPOSED_DIRTY_CONCRETE.asItem());
+            itemGroup.add(ModBlocks.DIRTY_CONCRETE_STAIRS.asItem());
+
             itemGroup.add(ModBlocks.OLD_CONCRETE.asItem());
+            itemGroup.add(ModBlocks.OLD_CONCRETE_STAIRS.asItem());
+
             itemGroup.add(ModBlocks.RETAINING_WALL.asItem());
             itemGroup.add(ModBlocks.VENDING_MACHINE.asItem());
             itemGroup.add(ModBlocks.VENDING_MACHINE_WHITE.asItem());

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "jihanki:block/old_concrete",
+    "side": "jihanki:block/old_concrete",
+    "top": "jihanki:block/old_concrete"
+  }
+}

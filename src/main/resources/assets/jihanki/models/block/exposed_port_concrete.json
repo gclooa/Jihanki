@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "jihanki:block/port_concrete",
+    "side": "jihanki:block/exposed_port_concrete"
+  }
+}
