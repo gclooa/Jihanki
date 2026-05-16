@@ -9,8 +9,7 @@ public class JihankiClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		// This entrypoint is suitable for setting up client-specific logic, such as rendering.
-		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.VENDING_MACHINE, RenderLayer.getCutout());
-		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.VENDING_MACHINE_WHITE, RenderLayer.getCutout());
-
+		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.VENDING_MACHINE_PART_WHITE, RenderLayer.getCutout());
+		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.VENDING_MACHINE_PART_RED, RenderLayer.getCutout());
 	}
 }

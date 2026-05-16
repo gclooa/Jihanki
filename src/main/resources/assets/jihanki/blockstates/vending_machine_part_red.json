@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "part=middle_left,facing=north": { "model": "jihanki:block/vending_machine_red" },
+    "part=middle_left,facing=south": { "model": "jihanki:block/vending_machine_red", "y": 180 },
+    "part=middle_left,facing=west":  { "model": "jihanki:block/vending_machine_red", "y": 270 },
+    "part=middle_left,facing=east":  { "model": "jihanki:block/vending_machine_red", "y": 90 },
+
+    "part=bottom_right": { "model": "jihanki:block/vending_machine_part" },
+    "part=bottom_left": { "model": "jihanki:block/vending_machine_part" },
+    "part=middle_right": { "model": "jihanki:block/vending_machine_part" },
+    "part=top_left": { "model": "jihanki:block/vending_machine_part" },
+    "part=top_right": { "model": "jihanki:block/vending_machine_part" }
+  }
+}

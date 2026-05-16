@@ -1,7 +1,6 @@
 package looa.jihanki.block;
 
 import looa.jihanki.Jihanki;
-import looa.jihanki.block.entity.VendingMachine;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -52,11 +51,14 @@ public class ModBlocks {
     public static final Block RETAINING_WALL = register(
             new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "retaining_wall", true
     );
-    public static final Block VENDING_MACHINE = register(
-            new VendingMachine(AbstractBlock.Settings.create().nonOpaque().sounds(BlockSoundGroup.STONE)), "vending_machine", true
+
+    public static final Block VENDING_MACHINE_PART_RED = register(
+            new VendingMachine(AbstractBlock.Settings.create()
+                    .nonOpaque().sounds(BlockSoundGroup.METAL).luminance(state -> 4)), "vending_machine_part_red", true
     );
-    public static final Block VENDING_MACHINE_WHITE = register(
-            new VendingMachine(AbstractBlock.Settings.create().nonOpaque().sounds(BlockSoundGroup.STONE)), "vending_machine_white", true
+    public static final Block VENDING_MACHINE_PART_WHITE = register(
+            new VendingMachine(AbstractBlock.Settings.create()
+                    .nonOpaque().sounds(BlockSoundGroup.METAL).luminance(state -> 4)), "vending_machine_part_white", true
     );
 
     public static void initialize() {
@@ -74,8 +76,6 @@ public class ModBlocks {
             itemGroup.add(ModBlocks.OLD_CONCRETE_STAIRS.asItem());
 
             itemGroup.add(ModBlocks.RETAINING_WALL.asItem());
-            itemGroup.add(ModBlocks.VENDING_MACHINE.asItem());
-            itemGroup.add(ModBlocks.VENDING_MACHINE_WHITE.asItem());
         });
     }
 }

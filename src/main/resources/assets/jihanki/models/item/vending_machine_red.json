@@ -1,5 +1,5 @@
 {
-  "parent": "jihanki:block/vending_machine",
+  "parent": "jihanki:block/vending_machine_red",
   "display": {
     "thirdperson_righthand": {
       "translation": [2, 0, 0],

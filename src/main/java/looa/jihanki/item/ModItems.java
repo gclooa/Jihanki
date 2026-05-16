@@ -31,10 +31,23 @@ public class ModItems {
             new SwordItem(AntiqueMaterial.INSTANCE, 5, 95.0F, new FabricItemSettings()), "antique_sword"
     );
 
+    public static final Item VENDING_MACHINE_RED = Registry.register(
+            Registries.ITEM,
+            new Identifier("jihanki", "vending_machine_red"),
+            new VendingMachineRed(new Item.Settings())
+    );
+    public static final Item VENDING_MACHINE_WHITE = Registry.register(
+            Registries.ITEM,
+            new Identifier("jihanki", "vending_machine_white"),
+            new VendingMachineWhite(new Item.Settings())
+    );
+
     public static void initialize() {
         Registry.register(Registries.ITEM_GROUP, JIHANKI_ITEM_GROUP_KEY, JIHANKI_ITEM_GROUP);
         ItemGroupEvents.modifyEntriesEvent(JIHANKI_ITEM_GROUP_KEY).register(itemGroup -> {
-            itemGroup.add(ModItems.ANTIQUE_SWORD);  // Add to item group.
+            itemGroup.add(ModItems.ANTIQUE_SWORD);
+            itemGroup.add(ModItems.VENDING_MACHINE_RED);
+            itemGroup.add(ModItems.VENDING_MACHINE_WHITE);
         });
     }
 }

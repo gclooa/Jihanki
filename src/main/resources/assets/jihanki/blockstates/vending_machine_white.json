@@ -1,8 +1,0 @@
-{
-	"variants": {
-		"facing=north": { "model": "jihanki:block/vending_machine_white" },
-		"facing=east":  { "model": "jihanki:block/vending_machine_white", "y":  90 },
-		"facing=south": { "model": "jihanki:block/vending_machine_white", "y": 180 },
-		"facing=west":  { "model": "jihanki:block/vending_machine_white", "y": 270 }
-	}
-}
