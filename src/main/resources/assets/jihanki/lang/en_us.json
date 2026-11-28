@@ -1,6 +1,7 @@
 {
   "itemGroup.jihanki": "Jihanki",
   "item.jihanki.antique_sword": "Antique Sword",
+  "block.jihanki.smoke_particle_emitter": "Smoke Particle Emitter",
   "block.jihanki.port_concrete": "Port Concrete",
   "block.jihanki.exposed_port_concrete": "Exposed Port Concrete",
   "block.jihanki.port_concrete_stairs": "Port Concrete Stairs",

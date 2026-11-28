@@ -5,6 +5,8 @@ import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.StairsBlock;
+import net.minecraft.block.entity.BlockEntityType;
+import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -74,6 +76,14 @@ public class ModBlocks {
             new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "yuushya_polished_granite", true
     );
 
+    public static final Block SMOKE_PARTICLE_EMITTER = register(
+            new SmokeParticleEmitterBlock(AbstractBlock.Settings.create().noCollision().nonOpaque()),
+            "smoke_particle_emitter", true
+    );
+    public static final BlockEntityType<SmokeParticleEmitterBlockEntity> SMOKE_PARTICLE_EMITTER_ENTITY =
+            Registry.register(Registries.BLOCK_ENTITY_TYPE, new Identifier(Jihanki.MOD_ID, "smoke_particle_emitter"),
+                    FabricBlockEntityTypeBuilder.create(SmokeParticleEmitterBlockEntity::new, SMOKE_PARTICLE_EMITTER).build());
+
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(JIHANKI_ITEM_GROUP_KEY).register(itemGroup -> {
             // Add to item group.
@@ -89,6 +99,7 @@ public class ModBlocks {
             itemGroup.add(ModBlocks.OLD_CONCRETE_STAIRS.asItem());
 
             itemGroup.add(ModBlocks.RETAINING_WALL.asItem());
+            itemGroup.add(ModBlocks.SMOKE_PARTICLE_EMITTER.asItem());
 
             itemGroup.add(ModBlocks.YUUSHYA_ANDESITE.asItem());
             itemGroup.add(ModBlocks.YUUSHYA_GRANITE.asItem());
