@@ -61,6 +61,19 @@ public class ModBlocks {
                     .nonOpaque().sounds(BlockSoundGroup.METAL).luminance(state -> 4)), "vending_machine_part_white", true
     );
 
+    public static final Block YUUSHYA_ANDESITE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "yuushya_andesite", true
+    );
+    public static final Block YUUSHYA_GRANITE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "yuushya_granite", true
+    );
+    public static final Block YUUSHYA_POLISHED_ANDESITE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "yuushya_polished_andesite", true
+    );
+    public static final Block YUUSHYA_POLISHED_GRANITE = register(
+            new Block(AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE)), "yuushya_polished_granite", true
+    );
+
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(JIHANKI_ITEM_GROUP_KEY).register(itemGroup -> {
             // Add to item group.
@@ -76,6 +89,11 @@ public class ModBlocks {
             itemGroup.add(ModBlocks.OLD_CONCRETE_STAIRS.asItem());
 
             itemGroup.add(ModBlocks.RETAINING_WALL.asItem());
+
+            itemGroup.add(ModBlocks.YUUSHYA_ANDESITE.asItem());
+            itemGroup.add(ModBlocks.YUUSHYA_GRANITE.asItem());
+            itemGroup.add(ModBlocks.YUUSHYA_POLISHED_ANDESITE.asItem());
+            itemGroup.add(ModBlocks.YUUSHYA_POLISHED_GRANITE.asItem());
         });
     }
 }

@@ -12,6 +12,10 @@
   "block.jihanki.retaining_wall": "Retaining Wall",
   "block.jihanki.vending_machine_part_white": "White Vending Machine",
   "block.jihanki.vending_machine_part_red": "Red Vending Machine",
+  "block.jihanki.yuushya_andesite": "Yuushya Andesite",
+  "block.jihanki.yuushya_granite": "Yuushya Granite",
+  "block.jihanki.yuushya_polished_andesite": "Yuushya Polished Andesite",
+  "block.jihanki.yuushya_polished_granite": "Yuushya Polished Granite",
   "resourcePack.jihanki.jihanki_ctm.name": "Jihanki Connected Textures",
   "resourcePack.jihanki.jihanki_ctm.description": "CTM required!"
 }
